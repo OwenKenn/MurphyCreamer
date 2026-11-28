@@ -69,6 +69,10 @@ nav {
 		color: var(--background);
 	}
 
+.menuButton {
+	display: none;
+}
+
 ul {
 	list-style: none;
 	padding: 0;
@@ -262,4 +266,97 @@ footer {
 	background-color: white;
 	border: 1px solid #999;
 	cursor: pointer;
+}
+
+/**
+	Mobile support
+**/
+@media (max-width: 700px) {
+	html {
+		scroll-padding-top: 3.5rem;
+	}
+
+	header {
+		padding: 2rem 1rem 1.5rem;
+	}
+	h1 {
+		font-size: 2rem;
+	}
+	.links li {
+		display: block;
+		margin: 0.25rem 0;
+	}
+
+	/* Nav: hamburger button that opens the full list */
+	.menuButton {
+		display: block;
+		width: 100%;
+		padding: 12px;
+		font-family: Georgia, serif;
+		font-size: 16px;
+		font-weight: bold;
+		text-align: left;
+		background: var(--light);
+		color: var(--accent);
+		border: none;
+		cursor: pointer;
+	}
+	nav ul {
+		display: none;
+		flex-direction: column;
+	}
+	nav ul.open {
+		display: flex;
+	}
+	nav ul li + li {
+		border-left: none;
+		border-top: 1px solid var(--accent);
+	}
+
+	h2 {
+		font-size: 22px;
+	}
+	h3 {
+		font-size: 18px;
+	}
+	.item {
+		padding: 0.75rem;
+	}
+	.item p, .item ul, .item li,
+	.item h4 {
+		padding-left: 3%;
+	}
+	.item .quote {
+		margin-left: 3% !important;
+	}
+
+	a, p, li {
+		overflow-wrap: anywhere;
+	}
+
+	.btn {
+		display: inline-block;
+		padding: 10px 14px;
+		margin: 10px 0;
+	}
+
+	.topButton {
+		width: 80px;
+	}
+
+	/* Connect Four */
+	.status {
+		font-size: 12px;
+		padding: 4px 2px;
+	}
+	.player select {
+		padding: 4px 0;
+		font-size: 14px;
+	}
+	.tile {
+		height: auto;
+		aspect-ratio: 1;
+		min-width: 0;
+		padding: 0;
+	}
 }

@@ -169,3 +169,20 @@ function resetGame() {
 
 startButton.addEventListener("click", startOrCancel);
 buildGrid();
+
+// Hamburger menu (only visible on mobile)
+const menuButton = document.getElementById("menuButton");
+const navList = document.getElementById("navList");
+
+menuButton.addEventListener("click", () => {
+	const isOpen = navList.classList.toggle("open");
+	menuButton.setAttribute("aria-expanded", isOpen);
+});
+
+// Close the menu after picking a section
+navList.addEventListener("click", (event) => {
+	if (event.target.tagName === "A") {
+		navList.classList.remove("open");
+		menuButton.setAttribute("aria-expanded", "false");
+	}
+});
