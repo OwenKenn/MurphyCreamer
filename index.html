@@ -4,7 +4,7 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<title>Murphy Creamer | Portfolio</title>
-		<!--Put thing here to get rid of globe defualt image-->
+		<link rel="icon" href="images/icon.svg">
 		<link rel="stylesheet" href="indexCSS.css">
 		<script src="indexScript.js" defer></script>
 	</head>
@@ -12,7 +12,7 @@
 	<body>
 		<header>
 			<h1>Murphy Creamer</h1>
-			<p>Computer Information Technology student</p>
+			<p>Computer Information Technology student at the Lethbridge Polytechnic</p>
 			<ul class="links">
 				<li><a href="mailto:murphy.creamer@lethpolytech.ca">murphy.creamer@lethpolytech.ca</a></li>
 				<li><a href="tel:+14035930868">403 593-0868</a></li>
@@ -25,8 +25,9 @@
 				<li><a href="#mission">Mission</a></li>
 				<li><a href="#education">Education</a></li>
 				<li><a href="#projects">Projects</a></li>
-				<li><a href="#experience">Experience</a></li>
 				<li><a href="#skills">Skills</a></li>
+				<li><a href="#experience">Experience</a></li>
+				<li><a href="#references">References</a></li>
 				<li><a href="#contact">Contact</a></li>
 			</ul>
 		</nav>
@@ -36,7 +37,7 @@
 				<h2>Mission Statement</h2>
 				<p>
 					I wish to translate complex IT capabilities into actionable business value, ensuring technology serves as a 
-					catalyst for real-world organizational success while retaining morality.
+					catalyst for real-world organizational success while staying grounding in ethics.
 				</p>
 			</section>
 
@@ -67,8 +68,9 @@
 				<h2>Projects</h2>
 				<div class="item">
 					<h3>EMAP-OS (Engravers Management and Product Ordering System)</h3>
+					<p>Sept 2026 - Present</p>
 					<h4>Project Description:</h4>
-					<p>I am the Database designer for EMAP-OS, a bulk order management system for a local business in lethbridge.</p>
+					<p>I am the Database designer for a bulk order management system for a local business in lethbridge.</p>
 					<h4>Example Data Flow Diagram (DFD):</h4>
 					<img src="images/DFDExample.png" alt="An example Data Flow Diagram from the system">
 					<h4>Example Entity Relationship Diagram (ERD):</h4>
@@ -99,7 +101,7 @@
 							<div class="player">
 							<div id="status1" class="status">Player 1</div>
 							<select id="color1">
-								<option>Red</option>
+								<option selected>Red</option>
 								<option>Green</option>
 								<option>Blue</option>
 							</select>
@@ -109,7 +111,7 @@
 								<div id="status2" class="status">Player 2</div>
 								<select id="color2">
 									<option>Red</option>
-									<option>Green</option>
+									<option selected>Green</option>
 									<option>Blue</option>
 								</select>
 							</div>
@@ -119,7 +121,7 @@
 								<select id="color3">
 									<option>Red</option>
 									<option>Green</option>
-									<option>Blue</option>
+									<option selected>Blue</option>
 								</select>
 							</div>
 						</div>
@@ -156,6 +158,36 @@
 				</div>
 			</section>
 			
+			<section id="skills">
+				<h2>Skills</h2>	
+				<!--Add the images here for each of these skills-->
+				<h4>Databases and IS design:</h4>
+					<ul class="tags">
+						<li>SQL</li>
+						<li>MySQL</li>
+						<li>ERD design</li>
+						<li>DFD design</li>
+						<li>Normalization</li>
+						<li>Data Dictonaries</li>
+					</ul>
+				<h4>Technical:</h4>
+				<!--Consider adding WEMP as a skill, removing Nginx, HTML+CSS, PHP, ect...-->
+					<ul class="tags">
+						<li>C#</li>
+						<li>Java</li>
+						<li>Nginx</li>
+						<li>HTML and CSS</li>
+						<li>PHP</li>
+						<li>Python</li>
+					</ul>
+				<h4>Professional:</h4>
+					<ul class="tags">
+						<li>Computer Hardware</li>
+						<li>Windows Server 2022 Management</li>
+						<li>Networking</li>
+					</ul>
+			</section>
+		
 			<section id="experience">
 				<h2>Experience</h2>
 				<div class="item">
@@ -195,27 +227,49 @@
 					</ul>
 				</div>
 			</section>
-
-			<section id="skills">
-				<h2>Skills</h2>
-				<ul class="tags">
-				<!--Add the images here for each of these skills-->
-					<li>SQL</li>
-					<li>ERD design</li>
-					<li>Python</li>
-					<li>C#</li>
-					<li>Java</li>
-					<li>HTML</li>
-					<li>CSS</li>
-				</ul>
+			
+			<section id="references">
+				<h2>References</h2>
+				<div class="item">
+					<h3>Timothy D. Frantz, CIS</h3>
+					<p>Instructor, Computer Information Technology</p>
+					<!--<p>"Murphy would be an asset to any company or business."</p>-->
+					<p class="quote">"Given the need for a new employee, I would hire Murphy with no hesitiation."</p>
+					<h4>Contact:</h4>
+					<ul>
+						<li>Email: <a href="mailto:timothy.frantz@lethpolytech.ca">timothy.frantz@lethpolytech.ca</a></li>
+						<li>Work Phone: <a href="tel:14033203202;ext=5574">403-320-3302x5574</a></li>
+						<li>Cell: <a href="tel:14033302656">403-330-2656</a></li>
+					</ul>
+					
+					<a href="" target="_blank"><button>Letter of Reference (PDF)</button></a>
+				</div>
+				
+				<div class="item">
+					<h3>Dan Sharp</h3>
+					<p>Student, Computer Information Technology, Lethbridge Polytechnic</p>
+					<p>Teammate, Half-Duplex Competency</p>
+					<p class="quote">
+					"Murphy is a person that takes his work incredibly seriously, no matter what he is tasked to do. 
+					He will get the task done and he will put more than enough effort in. He has one of the best work 
+					ethics that I have ever seen; I have worked alongside farmers and known people who work in the oil 
+					field."
+					</p>
+					<h4>Contact:</h4>
+					<ul>
+						<li>Email: <a href="mailto:houseofdansharp@gmail.com">houseofdansharp@gmail.com</a></li>
+						<li>Phone: <a href="tel:14036347546">403 634-7546</a></li>
+					</ul>
+				</div>
 			</section>
 		</main>
-
+		
 		<footer id="contact">
 			<h4 style="margin: 0;">Contact:</h4>
 			<ul class="links">
 				<li><a href="mailto:murphy.creamer@lethpolytech.ca">murphy.creamer@lethpolytech.ca</a></li>
 				<li><a href="tel:+14035930868">403 593-0868</a></li>
+				<li><a href="documents/Resume.pdf">Resume</a></li>
 			</ul>
 		</footer>
 		
