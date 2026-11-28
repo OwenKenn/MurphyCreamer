@@ -154,25 +154,29 @@ main {
 		font-style: italic;
 		margin-left: 5% !important;
 	}
-
-	.item button {
-		position: left;
-		font-family: Georgia, serif;
-		font-weight: bold;
-		background: var(--light);
-		color: var(--accent);
-	}
-		.item a button{
-			text-decoration: none;
-			margin: 10px;
-			font-size: 16px;
-		}
 		.item button:hover {
 			background-color: var(--accent);
 		}
 		.item a:hover button {
 			color: var(--background);
 		}
+
+.btn {
+	position: left;
+	font-family: Georgia, serif;
+	font-weight: bold;
+	background: var(--light);
+	color: var(--accent);
+	text-decoration: none;
+	padding: 5px;
+	margin: 10px;
+	font-size: 16px;
+	border: 1px var(--accent) solid;
+}
+	.btn:hover {
+		background: var(--accent);
+		color: var(--light);
+	}
 		
 .tags li {
 	display: inline-block;
