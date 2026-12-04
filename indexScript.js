@@ -1,3 +1,9 @@
+/**
+ @file	indexScript.js 
+ @name	Murphy Creamer
+ @brief	The main JavaScript file holding all the logic of the page.
+**/
+
 const topButton = document.getElementById("topButton");
 
 window.addEventListener("scroll", () => {

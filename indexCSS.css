@@ -1,3 +1,12 @@
+/**
+ @file	index.CSS
+ @name	Murphy Creamer
+ @brief	The main CSS file of the portfolio.
+**/
+
+/**
+	Desktop and Default CSS
+**/
 :root {
 	--text: #1f2933;
 	--background: #ffffff;
@@ -136,7 +145,7 @@ main {
 	background: var(--light);
 	border-left: 4px solid var(--accent);
 	border-bottom: 1px solid var(--accent);
-	margin-bottom: 1rem;
+	margin-bottom: 2.5rem;
 }
 	.item p, .item ul, .item li {
 		margin: 0;
